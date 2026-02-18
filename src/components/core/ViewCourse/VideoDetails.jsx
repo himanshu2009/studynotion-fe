@@ -25,6 +25,9 @@ const VideoDetails = () => {
   const [videoEnded, setVideoEnded] = useState(false)
   const [loading, setLoading] = useState(false)
 
+
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+
   useEffect(() => {
     ;(async () => {
       if (!courseSectionData.length) return
@@ -46,6 +49,7 @@ const VideoDetails = () => {
       }
     })()
   }, [courseSectionData, courseEntireData, location.pathname])
+  
 
   // check if the lecture is the first video of the course
   const isFirstVideo = () => {
